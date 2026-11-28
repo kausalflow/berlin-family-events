@@ -4,6 +4,128 @@
   "description": "Records added, changed or removed in the last 30 days, filtered by each source's rights.",
   "items": [
     {
+      "id": "rec_1c09e1131cb426b24fcc:removed:2026-11-28T14:15:06.473977+00:00",
+      "title": "Removed: Patchwork on stage / 2026-11-27 / 20:00 / Theater an der Parkaue",
+      "date_published": "2026-11-28T14:15:06.473977+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_1c09e1131cb426b24fcc",
+          "title": "Patchwork on stage",
+          "start_date": "2026-11-27",
+          "time_text": "20:00",
+          "venue": "Theater an der Parkaue",
+          "street": "Parkaue 29",
+          "postal_code": "10367",
+          "district": "Lichtenberg",
+          "age_min": 10,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.parkaue.de/spielplan/spielplan/patchwork-on-stage/2002/",
+          "_source": {
+            "source_id": "theater-an-der-parkaue",
+            "url": "https://www.parkaue.de/spielplan/",
+            "retrieved_at": "2026-11-27T15:08:34.851651+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:06.746026+00:00"
+          }
+        }
+      },
+      "url": "https://www.parkaue.de/spielplan/"
+    },
+    {
+      "id": "rec_f2b48850f72cbac66802:removed:2026-11-28T14:15:06.473977+00:00",
+      "title": "Removed: Der satan­archäo­lü­gen­ialko­höllische Wunschpunsch / 2026-11-27 / 10:00 - 11:25 / Theater an der Parkaue",
+      "date_published": "2026-11-28T14:15:06.473977+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_f2b48850f72cbac66802",
+          "title": "Der satan­archäo­lü­gen­ialko­höllische Wunschpunsch",
+          "start_date": "2026-11-27",
+          "time_text": "10:00 - 11:25",
+          "venue": "Theater an der Parkaue",
+          "street": "Parkaue 29",
+          "postal_code": "10367",
+          "district": "Lichtenberg",
+          "age_min": 7,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.parkaue.de/spielplan/spielplan/der-wunschpunsch/1897/",
+          "_source": {
+            "source_id": "theater-an-der-parkaue",
+            "url": "https://www.parkaue.de/spielplan/",
+            "retrieved_at": "2026-11-27T15:08:34.851651+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:06.746026+00:00"
+          }
+        }
+      },
+      "url": "https://www.parkaue.de/spielplan/"
+    },
+    {
+      "id": "rec_8f68ffc2578b32aedeab:removed:2026-11-28T14:15:03.447809+00:00",
+      "title": "Removed: Das Herz eines Boxers / 2026-11-27 / 11.00 Uhr / GRIPS Podewil am Alex",
+      "date_published": "2026-11-28T14:15:03.447809+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_8f68ffc2578b32aedeab",
+          "title": "Das Herz eines Boxers",
+          "start_date": "2026-11-27",
+          "time_text": "11.00 Uhr",
+          "venue": "GRIPS Podewil am Alex",
+          "age_min": 12,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.grips-theater.de/de/spielplan/das-herz-eines-boxers/3319",
+          "_source": {
+            "source_id": "grips-theater",
+            "url": "https://www.grips-theater.de/de/spielplan",
+            "retrieved_at": "2026-11-27T15:08:31.769405+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:03.286660+00:00"
+          }
+        }
+      },
+      "url": "https://www.grips-theater.de/de/spielplan"
+    },
+    {
+      "id": "rec_0c347538a11a9404d440:removed:2026-11-28T14:15:03.447809+00:00",
+      "title": "Removed: Princess / 2026-11-27 / 11.00 Uhr / GRIPS Hansaplatz",
+      "date_published": "2026-11-28T14:15:03.447809+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_0c347538a11a9404d440",
+          "title": "Princess",
+          "start_date": "2026-11-27",
+          "time_text": "11.00 Uhr",
+          "venue": "GRIPS Hansaplatz",
+          "age_min": 11,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.grips-theater.de/de/spielplan/princess/3266",
+          "_source": {
+            "source_id": "grips-theater",
+            "url": "https://www.grips-theater.de/de/spielplan",
+            "retrieved_at": "2026-11-27T15:08:31.769405+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:03.286660+00:00"
+          }
+        }
+      },
+      "url": "https://www.grips-theater.de/de/spielplan"
+    },
+    {
       "id": "rec_8c6e51bf2f2be6e024ac:removed:2026-11-27T15:08:34.878549+00:00",
       "title": "Removed: LOVE WORK MACHINE / 2026-11-26 / 11:30 / Theater an der Parkaue",
       "date_published": "2026-11-27T15:08:34.878549+00:00",
@@ -11988,110 +12110,6 @@
           "start_date": "2026-11-25",
           "time_text": "Wed, 25 Nov 2026 10:00:00 +0100",
           "source_url": "https://www.berlin.de/land/kalender/index.php?detail=285670&ls=0&c=14&kategorie[50]=3&date_start=23.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-23T16:00:32.670333+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-22T13:23:10.633703+00:00"
-          }
-        },
-        "fields": [
-          "source_url"
-        ]
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_811de732ad7fffcf1637:changed:2026-11-23T16:00:32.702789+00:00",
-      "title": "Changed: Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg (25.11.2026 10:00 - 19:00 Uhr) / 2026-11-25 / Wed, 25 Nov 2026 10:00:00 +0100",
-      "date_published": "2026-11-23T16:00:32.702789+00:00",
-      "_gleanyard": {
-        "change": "changed",
-        "record": {
-          "id": "rec_811de732ad7fffcf1637",
-          "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg (25.11.2026 10:00 - 19:00 Uhr)",
-          "start_date": "2026-11-25",
-          "time_text": "Wed, 25 Nov 2026 10:00:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=296810&ls=0&c=14&kategorie[50]=3&date_start=23.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-23T16:00:32.670333+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-22T13:23:10.633703+00:00"
-          }
-        },
-        "fields": [
-          "source_url"
-        ]
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_99094e2f819bbb64af00:changed:2026-11-23T16:00:32.702789+00:00",
-      "title": "Changed: Bilderbuchkino (25.11.2026 10:00 Uhr) / 2026-11-25 / Wed, 25 Nov 2026 10:00:00 +0100",
-      "date_published": "2026-11-23T16:00:32.702789+00:00",
-      "_gleanyard": {
-        "change": "changed",
-        "record": {
-          "id": "rec_99094e2f819bbb64af00",
-          "title": "Bilderbuchkino (25.11.2026 10:00 Uhr)",
-          "start_date": "2026-11-25",
-          "time_text": "Wed, 25 Nov 2026 10:00:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=241912&ls=0&c=14&kategorie[50]=3&date_start=23.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-23T16:00:32.670333+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-22T13:23:10.633703+00:00"
-          }
-        },
-        "fields": [
-          "source_url"
-        ]
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_45b2bce89970ccfadf26:changed:2026-11-23T16:00:32.702789+00:00",
-      "title": "Changed: Trinkwasser braucht keinen Müll – eine Zero-Waste-Ausstellung für Kinder (25.11.2026 10:00 Uhr) / 2026-11-25 / Wed, 25 Nov 2026 10:00:00 +0100",
-      "date_published": "2026-11-23T16:00:32.702789+00:00",
-      "_gleanyard": {
-        "change": "changed",
-        "record": {
-          "id": "rec_45b2bce89970ccfadf26",
-          "title": "Trinkwasser braucht keinen Müll – eine Zero-Waste-Ausstellung für Kinder (25.11.2026 10:00 Uhr)",
-          "start_date": "2026-11-25",
-          "time_text": "Wed, 25 Nov 2026 10:00:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=295535&ls=0&c=14&kategorie[50]=3&date_start=23.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-23T16:00:32.670333+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-22T13:23:10.633703+00:00"
-          }
-        },
-        "fields": [
-          "source_url"
-        ]
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_860632d8500e0fee40bb:changed:2026-11-23T16:00:32.702789+00:00",
-      "title": "Changed: Krabbelgruppen im Kindercafé des Stadtteilzentrums Kaulsdorf (25.11.2026 10:00 - 12:00 Uhr) / 2026-11-25 / Wed, 25 Nov 2026 10:00:00 +0100",
-      "date_published": "2026-11-23T16:00:32.702789+00:00",
-      "_gleanyard": {
-        "change": "changed",
-        "record": {
-          "id": "rec_860632d8500e0fee40bb",
-          "title": "Krabbelgruppen im Kindercafé des Stadtteilzentrums Kaulsdorf (25.11.2026 10:00 - 12:00 Uhr)",
-          "start_date": "2026-11-25",
-          "time_text": "Wed, 25 Nov 2026 10:00:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=236290&ls=0&c=14&kategorie[50]=3&date_start=23.11.2026",
           "_source": {
             "source_id": "berlin-de-bezirke-kinder",
             "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
