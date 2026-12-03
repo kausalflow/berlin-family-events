@@ -4,6 +4,128 @@
   "description": "Records added, changed or removed in the last 30 days, filtered by each source's rights.",
   "items": [
     {
+      "id": "rec_1e774a775e85aced1b1f:removed:2026-12-03T05:05:09.530866+00:00",
+      "title": "Removed: Regiert euch! / 2026-12-02 / 11:00 - 12:05 / Theater an der Parkaue",
+      "date_published": "2026-12-03T05:05:09.530866+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_1e774a775e85aced1b1f",
+          "title": "Regiert euch!",
+          "start_date": "2026-12-02",
+          "time_text": "11:00 - 12:05",
+          "venue": "Theater an der Parkaue",
+          "street": "Parkaue 29",
+          "postal_code": "10367",
+          "district": "Lichtenberg",
+          "age_min": 12,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.parkaue.de/spielplan/spielplan/regiert-euch/1997/",
+          "_source": {
+            "source_id": "theater-an-der-parkaue",
+            "url": "https://www.parkaue.de/spielplan/",
+            "retrieved_at": "2026-12-01T23:55:04.101154+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:06.746026+00:00"
+          }
+        }
+      },
+      "url": "https://www.parkaue.de/spielplan/"
+    },
+    {
+      "id": "rec_37018064f5e58417228c:removed:2026-12-03T05:05:09.530866+00:00",
+      "title": "Removed: Tschick / 2026-12-02 / 10:00 - 11:40 / Theater an der Parkaue",
+      "date_published": "2026-12-03T05:05:09.530866+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_37018064f5e58417228c",
+          "title": "Tschick",
+          "start_date": "2026-12-02",
+          "time_text": "10:00 - 11:40",
+          "venue": "Theater an der Parkaue",
+          "street": "Parkaue 29",
+          "postal_code": "10367",
+          "district": "Lichtenberg",
+          "age_min": 14,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.parkaue.de/spielplan/spielplan/tschick/1892/",
+          "_source": {
+            "source_id": "theater-an-der-parkaue",
+            "url": "https://www.parkaue.de/spielplan/",
+            "retrieved_at": "2026-12-01T23:55:04.101154+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:06.746026+00:00"
+          }
+        }
+      },
+      "url": "https://www.parkaue.de/spielplan/"
+    },
+    {
+      "id": "rec_b053e00770245739ad54:removed:2026-12-03T05:05:06.705982+00:00",
+      "title": "Removed: Woche - Woche / 2026-12-02 / 10.00 Uhr / GRIPS Hansaplatz",
+      "date_published": "2026-12-03T05:05:06.705982+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_b053e00770245739ad54",
+          "title": "Woche - Woche",
+          "start_date": "2026-12-02",
+          "time_text": "10.00 Uhr",
+          "venue": "GRIPS Hansaplatz",
+          "age_min": 6,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.grips-theater.de/de/spielplan/woche-woche/3326",
+          "_source": {
+            "source_id": "grips-theater",
+            "url": "https://www.grips-theater.de/de/spielplan",
+            "retrieved_at": "2026-12-01T23:55:00.733077+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:03.286660+00:00"
+          }
+        }
+      },
+      "url": "https://www.grips-theater.de/de/spielplan"
+    },
+    {
+      "id": "rec_19eb7cef61071f0cada4:removed:2026-12-03T05:05:06.705982+00:00",
+      "title": "Removed: KUCKUCKSNEST / 2026-12-02 / 10.00 Uhr / GRIPS Podewil am Alex",
+      "date_published": "2026-12-03T05:05:06.705982+00:00",
+      "_gleanyard": {
+        "change": "removed",
+        "record": {
+          "id": "rec_19eb7cef61071f0cada4",
+          "title": "KUCKUCKSNEST",
+          "start_date": "2026-12-02",
+          "time_text": "10.00 Uhr",
+          "venue": "GRIPS Podewil am Alex",
+          "age_min": 10,
+          "indoor": true,
+          "categories": [
+            "Theater"
+          ],
+          "source_url": "https://www.grips-theater.de/de/spielplan/kuckucksnest/3325",
+          "_source": {
+            "source_id": "grips-theater",
+            "url": "https://www.grips-theater.de/de/spielplan",
+            "retrieved_at": "2026-12-01T23:55:00.733077+00:00",
+            "mode": "selectors",
+            "first_seen": "2026-10-29T11:33:03.286660+00:00"
+          }
+        }
+      },
+      "url": "https://www.grips-theater.de/de/spielplan"
+    },
+    {
       "id": "rec_2bbbb17896b476b7fe3f:removed:2026-12-01T23:55:04.118111+00:00",
       "title": "Removed: Pinocchio / 2026-12-01 / 10:00 / Theater an der Parkaue",
       "date_published": "2026-12-01T23:55:04.118111+00:00",
@@ -12225,98 +12347,6 @@
           "start_date": "2026-11-30",
           "time_text": "Mon, 30 Nov 2026 17:00:00 +0100",
           "source_url": "https://www.berlin.de/land/kalender/index.php?detail=298196&ls=0&c=14&kategorie[50]=3&date_start=29.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-29T14:17:31.570513+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-29T14:17:31.570513+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_05f9db9441c5dafa7d19:added:2026-11-29T14:17:31.601907+00:00",
-      "title": "Added: Vorlesen in der Bibliothek (30.11.2026 16:30 Uhr) / 2026-11-30 / Mon, 30 Nov 2026 16:30:00 +0100",
-      "date_published": "2026-11-29T14:17:31.601907+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_05f9db9441c5dafa7d19",
-          "title": "Vorlesen in der Bibliothek (30.11.2026 16:30 Uhr)",
-          "start_date": "2026-11-30",
-          "time_text": "Mon, 30 Nov 2026 16:30:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=299111&ls=0&c=14&kategorie[50]=3&date_start=29.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-29T14:17:31.570513+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-29T14:17:31.570513+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_9910388b9e187771c5cc:added:2026-11-29T14:17:31.601907+00:00",
-      "title": "Added: Erzählzeit in der Dietrich-Bonhoeffer-Bibliothek (30.11.2026 16:30 - 17:30 Uhr) / 2026-11-30 / Mon, 30 Nov 2026 16:30:00 +0100",
-      "date_published": "2026-11-29T14:17:31.601907+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_9910388b9e187771c5cc",
-          "title": "Erzählzeit in der Dietrich-Bonhoeffer-Bibliothek (30.11.2026 16:30 - 17:30 Uhr)",
-          "start_date": "2026-11-30",
-          "time_text": "Mon, 30 Nov 2026 16:30:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=277576&ls=0&c=14&kategorie[50]=3&date_start=29.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-29T14:17:31.570513+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-29T14:17:31.570513+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_3c749aa4e2789733475c:added:2026-11-29T14:17:31.601907+00:00",
-      "title": "Added: Kamishibai Erzähltheater (30.11.2026 16:30 Uhr) / 2026-11-30 / Mon, 30 Nov 2026 16:30:00 +0100",
-      "date_published": "2026-11-29T14:17:31.601907+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_3c749aa4e2789733475c",
-          "title": "Kamishibai Erzähltheater (30.11.2026 16:30 Uhr)",
-          "start_date": "2026-11-30",
-          "time_text": "Mon, 30 Nov 2026 16:30:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=241924&ls=0&c=14&kategorie[50]=3&date_start=29.11.2026",
-          "_source": {
-            "source_id": "berlin-de-bezirke-kinder",
-            "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
-            "retrieved_at": "2026-11-29T14:17:31.570513+00:00",
-            "mode": "fields",
-            "first_seen": "2026-11-29T14:17:31.570513+00:00"
-          }
-        }
-      },
-      "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3"
-    },
-    {
-      "id": "rec_3c0ebe911ddb48a9f88f:added:2026-11-29T14:17:31.601907+00:00",
-      "title": "Added: Lesemontag bei Weinerts (30.11.2026 16:30 Uhr) / 2026-11-30 / Mon, 30 Nov 2026 16:30:00 +0100",
-      "date_published": "2026-11-29T14:17:31.601907+00:00",
-      "_gleanyard": {
-        "change": "added",
-        "record": {
-          "id": "rec_3c0ebe911ddb48a9f88f",
-          "title": "Lesemontag bei Weinerts (30.11.2026 16:30 Uhr)",
-          "start_date": "2026-11-30",
-          "time_text": "Mon, 30 Nov 2026 16:30:00 +0100",
-          "source_url": "https://www.berlin.de/land/kalender/index.php?detail=266521&ls=0&c=14&kategorie[50]=3&date_start=29.11.2026",
           "_source": {
             "source_id": "berlin-de-bezirke-kinder",
             "url": "https://www.berlin.de/land/kalender/index.php?rss&c=14&kategorie[50]=3",
