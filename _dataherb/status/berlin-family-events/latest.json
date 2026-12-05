@@ -14,29 +14,29 @@
     "url": "https://github.com/kausalflow/berlin-family-events"
   },
   "run": {
-    "id": "47277752209-1",
+    "id": "47530380932-1",
     "status": "success",
-    "started_at": "2026-12-04T05:58:44Z",
-    "finished_at": "2026-12-04T05:58:57Z",
-    "duration_seconds": 12.42,
+    "started_at": "2026-12-05T14:24:57Z",
+    "finished_at": "2026-12-05T14:25:09Z",
+    "duration_seconds": 11.659,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/kausalflow/berlin-family-events/actions/runs/47277752209"
+    "url": "https://github.com/kausalflow/berlin-family-events/actions/runs/47530380932"
   },
   "last_success": {
-    "id": "47277752209-1",
+    "id": "47530380932-1",
     "status": "success",
-    "started_at": "2026-12-04T05:58:44Z",
-    "finished_at": "2026-12-04T05:58:57Z",
-    "duration_seconds": 12.42,
+    "started_at": "2026-12-05T14:24:57Z",
+    "finished_at": "2026-12-05T14:25:09Z",
+    "duration_seconds": 11.659,
     "attempt": 1,
     "trigger": "schedule",
-    "url": "https://github.com/kausalflow/berlin-family-events/actions/runs/47277752209"
+    "url": "https://github.com/kausalflow/berlin-family-events/actions/runs/47530380932"
   },
   "datasets": [
     {
       "id": "berlin-family-events",
-      "rows": 412
+      "rows": 409
     }
   ],
   "checks": [
@@ -48,19 +48,19 @@
     {
       "name": "grips-theater",
       "status": "pass",
-      "value": 236
+      "value": 235
     },
     {
       "name": "theater-an-der-parkaue",
       "status": "pass",
-      "value": 77
+      "value": 75
     }
   ],
   "metrics": {
     "sources": 3,
     "sources_failing": 0,
     "sources_degraded": 0,
-    "records": 412,
+    "records": 409,
     "rejections": 3,
     "pages": 3,
     "model_calls": 0,
@@ -70,5 +70,5 @@
     "name": "gleanyard",
     "version": "0.13.0"
   },
-  "written_at": "2026-12-04T05:58:57Z"
+  "written_at": "2026-12-05T14:25:09Z"
 }
